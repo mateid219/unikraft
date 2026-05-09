@@ -40,7 +40,7 @@ In order to set up, configure, build and run applications on Unikraft using firs
 * `g++-aarch64-linux-gnu`
 * `bsdcpio`
 
-GCC >= 8 is required to build Unikraft.
+GCC >= 11 is required to build Unikraft.
 
 On Ubuntu/Debian or other `apt`-based distributions, use the following command to install the requirements:
 
